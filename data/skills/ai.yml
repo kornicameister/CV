@@ -5,3 +5,6 @@ subskill:
 - Prompt engineering
 - Knowledge bases
 - Claude
+- Multi-agent engineering workflows (planner, test writer, implementer, reviewer)
+- Evidence-driven prompt design (measured trials, decision records)
+- Output verification (OCR, schema-validated records)

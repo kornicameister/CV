@@ -7,3 +7,5 @@ subskill:
 - TypeScript
 - JSON
 - YAML
+- Hexagonal architecture (automated guards, pre-commit hooks)
+- Architecture decision records (ADRs)
