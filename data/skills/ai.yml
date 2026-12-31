@@ -8,5 +8,5 @@ subskill:
 - Multi-agent workflows
 - Evidence-driven prompting
 - Output verification
-- Reusable agent skills and instructions (versioned toolkit)
-- Cross-agent tooling (Claude Code, Codex, GitHub Copilot)
+- Agent skills toolkit
+- Cross-agent tooling

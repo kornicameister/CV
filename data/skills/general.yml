@@ -3,4 +3,4 @@ subskill:
   - technical leadership (led backend teams at AppYourself and Fujitsu)
   - automation (CDK, GitHub Actions, Makefile — applied across three organisations)
   - test-first development (TDD, BDD)
-  - agent toolkit maintenance (cross-agent installer with rollback, licence tracking for vendored material, tests, CI)
+  - agent toolkit maintenance (installer, licences, tests)
