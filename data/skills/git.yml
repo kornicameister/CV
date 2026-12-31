@@ -3,3 +3,4 @@ subskill:
 - subtree
 - modules
 - rebasing, merges
+- Conventional Commits (commitlint, husky hooks)
