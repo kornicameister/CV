@@ -80,11 +80,7 @@ web/
 
 ## Deployment
 
-### GitHub Pages
-
-1. Build: `make web`
-2. Deploy `web/dist/` to `gh-pages` branch
-3. GitHub Actions handles this automatically on push to `master`
+This site is no longer deployed. GitHub Pages serves the redirect page from `redirect/` instead.
 
 ### Manual Deploy
 

@@ -56,4 +56,4 @@ data/**/*.yml
 ## Deployment
 
 - PDF: GitHub Release artifact (on `v*` tags)
-- Web: GitHub Pages via `deploy-web.yml` workflow, published at `https://kornicameister.github.io/CV`
+- Web: `web/` is not deployed. `deploy-web.yml` publishes `redirect/`, which sends `https://kornicameister.github.io/CV/` to `https://kornicameister.github.io/cv/`
