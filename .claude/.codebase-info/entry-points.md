@@ -30,5 +30,4 @@ Recursively resolves `!include <path>` directives. No arguments beyond the input
 | Trigger | Workflow | Result |
 |---------|----------|--------|
 | Push/PR to `master` | `.github/workflows/ci.yml` | Prettier check → PDF/JSON build → artifact upload |
-| `v*` tag push | `.github/workflows/release.yml` | GitHub Release with PDF/JSON attached |
 | Push to `master` that changes `redirect/` or the workflow | `.github/workflows/deploy-web.yml` | Redirect page deployed to GitHub Pages |
