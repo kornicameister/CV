@@ -56,7 +56,6 @@ CV/
 │
 ├── .github/workflows/       # CI/CD
 │   ├── ci.yml               # Prettier + PDF/JSON build
-│   ├── release.yml          # Creates GitHub Release on v* tags
 │   └── deploy-web.yml       # Deploys redirect/ to GitHub Pages
 │
 └── specs/                   # Design notes / architecture decisions

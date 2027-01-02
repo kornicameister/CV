@@ -1,10 +1,10 @@
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/kornicameister/CV)
-
-![GitHub Workflow Status](https://img.shields.io/github/workflow/status/kornicameister/CV/CI)
-![GitHub Workflow Status](https://img.shields.io/github/workflow/status/kornicameister/CV/Release)
+![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/kornicameister/CV/ci.yml?branch=master)
 
 # CV
 Personal CV (src)
+
+The current CV, including the PDF, is at https://kornicameister.github.io/cv/.
+GitHub releases are no longer published; the existing ones are outdated.
 
 ## Web Version
 
