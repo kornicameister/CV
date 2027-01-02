@@ -39,7 +39,7 @@ items: [skill1, skill2]
 
 ## Build determinism
 
-- Prettier enforced on `cv.yml` in CI (`--check` only, no autofix)
+- Prettier enforced on `cv.yml` and `data/` in CI (`--check` only, no autofix)
 - Python deps locked via `uv.lock` — always use `uv run` to ensure reproducibility
 - Docker image tag `pandoc:latest` is local; rebuilt with `make build_docker`
 
@@ -67,9 +67,10 @@ for view transitions. Client-side JS lives in `<script>` blocks in `index.astro`
 
 ## Error handling
 
-`expand_includes.py` prints a warning to stderr for missing includes and returns the raw
-`!include` directive unchanged — allowing the build to continue but making the output incorrect.
-Treat any warning from this script as a build failure.
+`expand_includes.py` prints an error to stderr and exits 1, which stops the build, when:
+
+- an included file is missing
+- an unquoted number would change when YAML reads it, e.g. `10.2020` → `10.202`; quote the value
 
 ## CI/CD
 

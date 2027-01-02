@@ -1,11 +1,11 @@
 category: Backend
 subskill:
-- Python 3.x
-- SQL
-- OpenAPI (Swagger)
-- Java
-- TypeScript
-- JSON
-- YAML
-- Hexagonal architecture
-- ADRs
+  - Python 3.x
+  - SQL
+  - OpenAPI (Swagger)
+  - Java
+  - TypeScript
+  - JSON
+  - YAML
+  - Hexagonal architecture
+  - ADRs

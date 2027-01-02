@@ -7,19 +7,43 @@ import sys
 import re
 from pathlib import Path
 
+import yaml
 
-def expand_includes(content: str, base_path: Path) -> str:
-    """Expand !include directives recursively"""
+
+class ExpandError(Exception):
+    """CV source that cannot be expanded without losing data"""
+
+
+def check_numbers(content: str, source: Path) -> None:
+    """Reject unquoted numbers that YAML would change, e.g. 10.2020 -> 10.202"""
+    resolver = yaml.SafeLoader("")
+    number_tags = ("tag:yaml.org,2002:int", "tag:yaml.org,2002:float")
+    for token in yaml.scan(content, Loader=yaml.SafeLoader):
+        if not isinstance(token, yaml.ScalarToken) or not token.plain:
+            continue
+        tag = resolver.resolve(yaml.ScalarNode, token.value, (True, False))
+        if tag not in number_tags:
+            continue
+        parsed = yaml.safe_load(token.value)
+        if str(parsed) != token.value:
+            raise ExpandError(
+                f"{source}:{token.start_mark.line + 1}: {token.value} "
+                f"would be read as {parsed}, quote it: '{token.value}'"
+            )
+
+
+def expand_includes(content: str, source: Path) -> str:
+    """Expand !include directives recursively; source is the file content came from"""
+    check_numbers(content, source)
 
     def replace_include(match):
-        include_path = base_path / match.group(1)
+        include_path = source.parent / match.group(1)
         if not include_path.exists():
-            print(f"Warning: {include_path} not found", file=sys.stderr)
-            return match.group(0)
+            raise ExpandError(f"{include_path} not found (included from {source})")
 
         included = include_path.read_text().rstrip('\n')
         # Recursively expand includes
-        expanded = expand_includes(included, include_path.parent)
+        expanded = expand_includes(included, include_path)
 
         # Get the line containing !include
         line_start = content.rfind('\n', 0, match.start()) + 1
@@ -75,5 +99,9 @@ if __name__ == '__main__':
         sys.exit(1)
     
     content = input_file.read_text()
-    expanded = expand_includes(content, input_file.parent)
+    try:
+        expanded = expand_includes(content, input_file)
+    except ExpandError as error:
+        print(f"Error: {error}", file=sys.stderr)
+        sys.exit(1)
     print(expanded)
