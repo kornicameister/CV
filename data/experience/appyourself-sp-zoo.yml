@@ -12,7 +12,7 @@ tasks:
         which unlocked parallel E2E testing at maximum component isolation
       - authored multiple specifications used powering the full-stack team to deliver coherent
         implementation's vision
-      - introduced and succesfully implemented OpenAPI driven API development for public-to-service
+      - introduced and successfully implemented OpenAPI driven API development for public-to-service
         and service-to-service paradigms
       - designed the AWS organisation structure with CDK from day one, providing the
         foundation all subsequent services built on

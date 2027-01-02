@@ -4,7 +4,6 @@
 Personal CV (src)
 
 The current CV, including the PDF, is at https://kornicameister.github.io/cv/.
-GitHub releases are no longer published; the existing ones are outdated.
 
 ## Web Version
 
