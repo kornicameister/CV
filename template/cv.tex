@@ -1,14 +1,16 @@
-\documentclass[$fontSize$, $format$]{awesome-cv}
+\documentclass[$fontSize$, $format$$if(papersize)$, $papersize$paper$endif$]{awesome-cv}
 \usepackage{enumitem}
 \geometry{$geometry$}
 \urlstyle{same}
+\hyphenation{AppYourself}
 
 % stuff needed to drop last \s, from the end of skill list
 \def\striplast#1{\striplastHelper{#1}#1\end s\end\eend}
 \def\striplastHelper#1#2, \end#3\eend{\ifx\end#3\end#1\else#2\fi}
 % end of stupid helper
 
-\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+% a line may break only after the bar, never inside a link
+\renewcommand{\acvHeaderSocialSep}{\nobreak\hskip.5em\textbar\hskip.5em\relax}
 \colorlet{awesome}{awesome-$color$}
 
 \photo{$basic.photoUrl$}
