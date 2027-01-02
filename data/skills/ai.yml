@@ -1,11 +1,11 @@
 category: AI
 subskill:
-- MCP servers
-- Agents
-- Prompt engineering
-- Knowledge bases
-- Claude
-- Multi-agent workflows
-- Evidence-driven prompting
-- Output verification
-- Cross-agent skills toolkit
+  - MCP servers
+  - Agents
+  - Prompt engineering
+  - Knowledge bases
+  - Claude
+  - Multi-agent workflows
+  - Evidence-driven prompting
+  - Output verification
+  - Cross-agent skills toolkit
