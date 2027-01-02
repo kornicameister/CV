@@ -118,6 +118,9 @@ YAML → JSON conversion uses `ingy/yaml-to-json` Docker image. Output is used f
 
 ## Working with CV Data
 
+CI checks `cv.yml` and `data/` with Prettier. Format them with
+`npx prettier@3 --write cv.yml data`.
+
 ### Adding a New Experience Entry
 
 1. Create `data/experience/company-name.yml` with structure:
@@ -134,6 +137,9 @@ tasks:
       - bullet point description
       - another bullet point
 ```
+
+   Quote a date whose year ends in 0 (`start: '10.2020'`). Unquoted, YAML reads it as the
+   number 10.202; `expand_includes.py` stops the build when that would happen.
 
 2. Add `!include data/experience/company-name.yml` to `cv.yml` under `experience:`
 
