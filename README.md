@@ -8,7 +8,10 @@ Personal CV (src)
 
 ## Web Version
 
-The CV is also available as a modern SPA website.
+The CV is published at https://kornicameister.github.io/cv/. The old address, `/CV/`,
+serves the redirect page from [`redirect/`](redirect/).
+
+The previous SPA website is kept in `web/` and is no longer deployed.
 
 ### Build Web Version
 

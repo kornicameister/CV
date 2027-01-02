@@ -26,7 +26,7 @@
 |----------|-----|
 | Docker | Pandoc+XeLaTeX build environment; `ingy/yaml-to-json` for JSON conversion |
 | GitHub Actions | CI (prettier check, PDF/JSON build), web deploy, release |
-| GitHub Pages | Hosts the Astro SPA at `https://kornicameister.github.io/CV` |
+| GitHub Pages | Redirects `https://kornicameister.github.io/CV/` to `https://kornicameister.github.io/cv/` |
 
 ## Source-of-truth files
 
