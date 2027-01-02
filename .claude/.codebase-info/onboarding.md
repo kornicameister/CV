@@ -61,5 +61,5 @@ Run `cd web && npm run dev` for hot-reload during development.
 ## CI
 
 Push to `master` or open a PR → CI checks prettier on `cv.yml`, builds PDF + JSON, uploads as artifact.
-Tag `v*` → Release workflow creates a GitHub Release with PDF and JSON.
+The current CV is published at https://kornicameister.github.io/cv/.
 Push to `master` (after merge) → Astro site deployed to GitHub Pages.

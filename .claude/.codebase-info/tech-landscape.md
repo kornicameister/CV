@@ -25,7 +25,7 @@
 | Platform | Use |
 |----------|-----|
 | Docker | Pandoc+XeLaTeX build environment; `ingy/yaml-to-json` for JSON conversion |
-| GitHub Actions | CI (prettier check, PDF/JSON build), web deploy, release |
+| GitHub Actions | CI (prettier check, PDF/JSON build), web deploy |
 | GitHub Pages | Redirects `https://kornicameister.github.io/CV/` to `https://kornicameister.github.io/cv/` |
 
 ## Source-of-truth files

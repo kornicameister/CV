@@ -165,7 +165,8 @@ items:
 GitHub Actions workflows in `.github/workflows/`:
 
 - **CI**: Runs on push/PR to master. Prettier checks `cv.yml`, builds PDF and JSON, uploads artifacts.
-- **Release**: Runs on version tags (`v*`). Creates GitHub release with PDF/JSON.
+
+There is no release workflow. The current CV is published at https://kornicameister.github.io/cv/.
 
 ## Dependencies
 
