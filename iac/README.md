@@ -6,7 +6,9 @@ CloudFormation stacks for one-time manual infrastructure setup. Not integrated w
 
 ### `oidc-bedrock.yml`
 
-Creates a GitHub Actions OIDC identity provider and an IAM role that allows the CI `translate` job to call AWS Bedrock (Claude Haiku) for CV translation.
+Creates a GitHub Actions OIDC identity provider and an IAM role that allows a CI translation job to call AWS Bedrock (Claude Haiku) for CV translation.
+
+> The translation jobs are currently removed from `ci.yml` because the Polish CV is postponed. No workflow uses this role or the secrets below until the jobs are restored.
 
 **Deploy (once):**
 
@@ -35,7 +37,7 @@ aws cloudformation deploy \
 
 ## GitHub Secrets Required
 
-Add these in Settings → Secrets and variables → Actions:
+Needed only when the translation jobs are enabled. Add these in Settings → Secrets and variables → Actions:
 
 | Secret | Value |
 |---|---|
